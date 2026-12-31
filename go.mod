@@ -1,6 +1,6 @@
 module github.com/nlink-jp/eml-to-jsonl
 
-go 1.27.4
+go 1.27.5
 
 require github.com/nlink-jp/mailparse v0.3.1
 
